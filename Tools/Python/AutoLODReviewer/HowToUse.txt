@@ -1,0 +1,4 @@
+py "E:\Project\UnrealEngine\GameCreation5_3\MyScript\Tools\Python\AutoLODReviewer\AutoLODReviewer.py" 10
+
+引数説明：
+1: LOD生成の対象となるメッシュのLOD数。このLOD数以下が対象となる。
